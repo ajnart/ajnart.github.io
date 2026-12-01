@@ -1,0 +1,20 @@
+index.html
+  s_13d0d7fbdc6a3c::t_3b8c5e4e851899 686
+  s_13d0d7fbdc6a3c::t_1cea05c836dc4f 536,539-540,543,550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df3775b90d85ab017d05593914508d9eab6ffaa3",
+  "prompts": {},
+  "sessions": {
+    "s_13d0d7fbdc6a3c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11711-85ff-7643-8d77-2e25338e81e7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Thomas Camlong <thomas@ajnart.fr>"
+    }
+  }
+}
