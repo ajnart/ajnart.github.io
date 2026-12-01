@@ -1,0 +1,19 @@
+index.html
+  s_13d0d7fbdc6a3c::t_67f1c538341f48 553-556
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f0e068edbe827b3ba3fc831284ab301fdb7e6c0e",
+  "prompts": {},
+  "sessions": {
+    "s_13d0d7fbdc6a3c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11711-85ff-7643-8d77-2e25338e81e7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Thomas Camlong <thomas@ajnart.fr>"
+    }
+  }
+}
