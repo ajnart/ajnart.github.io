@@ -21,7 +21,7 @@ npm run pdf
 ## Why it's ATS-friendly
 
 - Text-based PDF (not an image), single column, A4, 2 pages, no page headers/footers.
-- Standard section names: `Experience`, `Skills`, `Education`.
+- Standard section names: `Experience` and `Education`.
 - Roles, companies, locations, dates, and employment types are semantically separated.
 - Skills are comma-separated so parsers tokenize them correctly.
 - Dates use `MMM YYYY` ranges; contact info lives in the body (not a page header).
