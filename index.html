@@ -490,7 +490,8 @@
           </p>
           <ul class="bullets">
             <li>
-              Led development of the platform that runs Habs AI’s brain-signal models and turns their results into reports for enterprise research teams.
+              Built serverless workflows to scale report throughput for enterprise researchers using Habs AI’s in-house brain-signal models. Added persistent job state,
+              retries with backoff, and resumable execution so interrupted analyses can continue without starting over.
             </li>
             <li>
               Identified repetitive work in study setup and replaced a Google Forms questionnaire with an internal tool that gave researchers control over how responses
@@ -504,8 +505,8 @@
               evaluation.
             </li>
             <li>
-              Built API and Model Context Protocol (MCP) integrations and worked directly with customers to embed Habs analyses in their existing workflows. Added UI and
-              event support following the MCP v2 RFC.
+              Built API and Model Context Protocol (MCP) 2.0 integrations and worked with customers to embed Habs analyses in their workflows. Added streamed tool
+              output, custom interfaces using the MCP Apps standard, and webhook subscriptions following the draft MCP Events spec.
             </li>
             <li>
               Built a full-stack photo booth for a Microsoft CoWork Labs collaboration, using Azure and Habs' neuroscience models to score participants' photos and
@@ -576,7 +577,7 @@
               Led product direction, architecture, release management, and developer experience, building AI-assisted contributor tooling to accelerate community development.
             </li>
             <li>Designed and implemented an MCP server enabling AI agents to manage Homarr instances through natural language.</li>
-            <li>Built an in-app AI assistant with the Vercel AI SDK and Assistant UI, streaming conversational updates over SSE.</li>
+            <li>Built a streaming AI assistant with custom interfaces for tool calls and approvals, so users can work with live dashboards and create widgets from chat.</li>
           </ul>
           <p class="skills"><span>Skills:</span> TypeScript, React, Open Source, Product Architecture, Developer Experience, MCP, Vercel AI SDK, Assistant UI, SSE</p>
         </div>
@@ -591,9 +592,12 @@
             · <span class="employment-type">Side Project</span>
           </p>
           <ul class="bullets">
-            <li>Built and monetized an icon library containing 3,000+ high-quality dashboard icons.</li>
-            <li>Grew organic search traffic by an average of 30% month-over-month, reaching 2.5M+ monthly search impressions.</li>
-            <li>Built the platform from scratch and drove SEO strategy, resulting in 10M+ monthly page views.</li>
+            <li>Built and monetized a 3,000+ icon catalog that reached 10M monthly search impressions and 600k unique visitors over 30 days (Cloudflare).</li>
+            <li>
+              Published <a href="https://chatgpt.com/plugins/plugin_asdk_app_6adb7403f24881918e4a466aaafac771?search=dashboard">Dashboard Icons for ChatGPT</a>,
+              backed by a public MCP server that lets users find and preview icons in chat.
+            </li>
+            <li>Built an automated workflow that detects searches with no matching icon and uses Vercel AI SDK agents to find candidates on the web.</li>
           </ul>
           <p class="skills"><span>Skills:</span> SEO, TypeScript, Next.js, Product Engineering, Entrepreneurship</p>
         </div>
